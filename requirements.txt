@@ -1,0 +1,15 @@
+# StudyMate AI - Python 3.11 or newer
+# "~=" means "this version or a newer compatible one, but not the next major version".
+
+streamlit~=1.68
+openai~=3.73
+langchain-core~=1.9
+langchain-openai~=1.8
+langchain-text-splitters~=1.2
+langchain-chroma~=1.2
+chromadb~=1.5
+pymupdf~=2.2
+python-dotenv~=1.2
+
+# Only needed to run the automated tests
+pytest~=9.2
