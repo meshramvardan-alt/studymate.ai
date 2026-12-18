@@ -1,0 +1,2 @@
+# studymate.ai
+college project 
